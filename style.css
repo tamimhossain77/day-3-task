@@ -1,0 +1,36 @@
+.parents{
+    display: flex;
+    justify-content: space-between;
+    background-color: aquamarine;
+    border-radius: 4px;
+    width: 2000px;
+    width: 1470px;
+   margin: auto;
+
+    
+}
+.child{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.Put-banner{
+width: 1475px;
+margin-top: 40px;
+margin: auto;
+margin-top: 40px;
+
+}
+.flex{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 240px
+    
+}
+.Tutul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 240px;
+}
